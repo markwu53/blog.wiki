@@ -6,3 +6,6 @@ We have a rule framework. We encounter a case. We don't just "learn" a rule from
 * confirmed by a case
 * grow a rule from the rule framework.
 * need a direction from the position of rule framework to the problem case.
+* need a mechanism to grow in a certain direction.
+* need a mechanism to define position.
+* need a mechanism to adjust a current arm so that the hand adjust direction by keep position.
