@@ -10,3 +10,4 @@ We have a rule framework. We encounter a case. We don't just "learn" a rule from
 * need a mechanism to grow in a certain direction.
 * need a mechanism to define position.
 * need a mechanism to adjust a current arm so that the hand adjust direction by keep position.
+* by going a direction and eventually reach the problem position, we actually *touch* the problem. We adjust the *pose* so that the touch is very *comfortable*.
