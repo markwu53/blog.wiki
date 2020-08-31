@@ -1,11 +1,11 @@
 ## Rule of Rules
 
-We have a rule framework. We encounter a case. We don't just "learn" a rule from the case. We *derive* a rule from the rule framework, and *confirm* the rule with the case.
+We have a *rule framework*. We encounter a *case*. We don't just "learn" a rule from the case. We *derive* a rule from the rule framework, and *confirm* the rule with the case.
 
 * The rule framework is not a collection of rules. It's a higher level abstraction.
 * derive a rule
 * confirmed by a case
-* grow a rule from the rule framework.
+* *grow* a rule from the rule framework.
 * need a direction from the position of rule framework to the problem case.
 * need a mechanism to grow in a certain direction.
 * need a mechanism to define position.
